@@ -1,0 +1,40 @@
+.image-container {
+    margin: auto;
+    padding: 0;
+    width: 100%;
+    background-image: url('/assets/home.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    min-height: 250px;
+    background-color: rgb(143, 205, 173, .8);
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    padding: 0px;
+    margin: 0px;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10%;
+    background-color: rgb(250, 235, 215, .8);
+    margin: 20px;
+    padding: 10px;
+    max-width: 300px;
+}

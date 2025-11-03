@@ -1,0 +1,52 @@
+<div class="image-container">
+    <!-- <h1>Clients</h1> -->
+    <div class="position"><br>
+    <div class="entry">
+
+        <h2>Add a new Client:</h2>
+        
+        <form>
+            <div class="formGroup">
+                <label for name>Client Name:</label>
+                <input type="text" name="name">
+            </div>
+            <div class="formGroup">
+                <label for company>Client Company:</label>
+                <input type="text" name="company">
+            </div>
+            <div class="formGroup">
+                <label for email>Client Email:</label>
+                <input type="email" name="email">
+            </div>
+            <div class="formGroup">
+                <label for phone>Client Phone Number:</label>
+                <input type="tel" name="phone">
+            </div>
+            <div class="formGroup">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </div>
+    <br>
+    <br>
+    <div class="funkytitle"><h2>Current Clients:</h2></div>
+    <br>
+    <div class="list">
+        
+        <!-- <hr> -->
+        <div class="client-list" *ngFor="let c of clients">
+        <!-- <ul class="client-list">
+            <li *ngFor="let c of clients"> -->
+                <div class="clientCards">
+                    <h3>{{c.name}}</h3>
+                    <p>{{c.company}}</p>
+                    <h4>Contacts:</h4>
+                    <p>{{c.email}}</p>
+                    <p>{{c.phoneNumber}}</p>
+                </div>
+            <!-- </li> -->
+        <!-- </ul> -->
+         </div>
+    </div>
+</div>
+</div>
